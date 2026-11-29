@@ -297,7 +297,18 @@ public class DialcodePrinted : MonoBehaviour{
             if (position < fragmentDeDialogue.Count) Action();
         } else if (fragment.type == TypeDialogue.variable){
             
-        } else {
+        } else if(fragment.type == TypeDialogue.Combat){
+            PlayerPositionLocally._instance.idYokai1 = fragment.idYokai1;
+            PlayerPositionLocally._instance.niveauYokai1 = fragment.niveauYokai1;
+            PlayerPositionLocally._instance.idYokai2 = fragment.idYokai2;
+            PlayerPositionLocally._instance.niveauYokai2 = fragment.niveauYokai2;
+            PlayerPositionLocally._instance.idYokai3 = fragment.idYokai3;
+            PlayerPositionLocally._instance.niveauYokai3 = fragment.niveauYokai3;
+
+            PlayerPositionLocally._instance.StoreThePlayerPositionLocally(false);
+            StartCoroutine(PlayerPositionLocally._instance.Teleport("Combat2", true, gameObject));
+        }
+        else {
             position++;
             AvancerJusqueAuProchainDialogue();
             if (position < fragmentDeDialogue.Count) Action();

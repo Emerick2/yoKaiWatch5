@@ -29,6 +29,12 @@ public class FragmentDeDialogue{
     public string surnomYoKai = "";
     public bool donnerTousPvPourTousLesYoKai = true;
     public int combienDePv = 0;
+    [Min(0)] public int idYokai1 = 0;
+    [Range(1,99)] public int niveauYokai1 = 10;
+    [Min(0)] public int idYokai2 = 0;
+    [Range(1,99)] public int niveauYokai2 = 10;
+    [Min(0)] public int idYokai3 = 0;
+    [Range(1,99)] public int niveauYokai3 = 10;
 
     public Sprite image {
         get {

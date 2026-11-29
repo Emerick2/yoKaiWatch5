@@ -549,6 +549,21 @@ public class DialcodeV4 : EditorWindow{
                     f.combienDePv = AjouterQuantitée("Combien en nombre de pv veut tu soigner tes yo kai", f.combienDePv);
                 }
                 break;
+            case TypeDialogue.Combat:
+                f.idYokai1 = AjoutNombre("Identifiant du premier yo-kai.", f.idYokai1);
+                f.niveauYokai1 = AjoutNombre("Quel est le niveau du yo-kai",f.niveauYokai1);
+                
+                if(f.idYokai1 > 0 || f.idYokai2 > 0)
+                {
+                    f.idYokai2 = AjoutNombre("Identifiant du deuxième yo-kai.", f.idYokai2);
+                    f.niveauYokai2 = AjoutNombre("Quel est le niveau du yo-kai",f.niveauYokai2); 
+                }
+                if((f.idYokai1 > 0 && f.idYokai2 > 0) || f.idYokai3 > 0)
+                {
+                    f.idYokai3 = AjoutNombre("Identifiant du troisième yo-kai.", f.idYokai3);
+                    f.niveauYokai3 = AjoutNombre("Quel est le niveau du yo-kai",f.niveauYokai3);
+                }
+                break;
 
         }
     }

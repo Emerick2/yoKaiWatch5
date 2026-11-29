@@ -14,5 +14,6 @@ public enum TypeDialogue{
     infoQuest,
     variable,
     amiYoKai,
-    redonnerLesPv         
+    redonnerLesPv,
+    Combat        
 }
