@@ -72,28 +72,28 @@ public class Gestionnaire_Tabloblablas : MonoBehaviour
     }
 
 
-    string FonctionA()
-    {
-        string text = "text";
-        return text;
-    }
+    // string FonctionA()
+    // {
+    //     string text = "text";
+    //     return text;
+    // }
 
-    string FonctionB()
-    {
-        string text = "text";
-        return text + FonctionA();
-    }
+    // string FonctionB()
+    // {
+    //     string text = "text";
+    //     return text + FonctionA();
+    // }
 
-     int D()
-     { 
-        int monNombre = 1;
-        for(int i = 0; i < 5; i++)
-        {
-            monNombre+=i;
-        }
+    //  int D()
+    //  { 
+    //     int monNombre = 1;
+    //     for(int i = 0; i < 5; i++)
+    //     {
+    //         monNombre+=i;
+    //     }
 
-        return monNombre;
-     }
+    //     return monNombre;
+    //  }
 
 
 
